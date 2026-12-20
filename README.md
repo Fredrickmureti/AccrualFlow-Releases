@@ -21,14 +21,14 @@
 
 ## Download
 
-### Test version: 1.1.1-beta.6
+### Test version: 1.1.1-beta.7
 
-Released 2026-12-17 · [What's new](https://github.com/Fredrickmureti/AccrualFlow-Releases/releases/tag/v1.1.1-beta.6)
+Released 2026-12-20 · [What's new](https://github.com/Fredrickmureti/AccrualFlow-Releases/releases/tag/v1.1.1-beta.7)
 
 | Download | What it is |
 | --- | --- |
-| **[Download AccrualFlow 1.1.1-beta.6 for Windows](https://github.com/Fredrickmureti/AccrualFlow-Releases/releases/download/v1.1.1-beta.6/AccrualFlow-Setup-1.1.1-beta.6-x64.exe)** | Setup program, 125 MB. Recommended: installs the app and keeps it up to date. |
-| [Portable version](https://github.com/Fredrickmureti/AccrualFlow-Releases/releases/download/v1.1.1-beta.6/AccrualFlow-Portable-1.1.1-beta.6-x64.exe) | Single file, 124 MB. Runs without installing; does not update itself. |
+| **[Download AccrualFlow 1.1.1-beta.7 for Windows](https://github.com/Fredrickmureti/AccrualFlow-Releases/releases/download/v1.1.1-beta.7/AccrualFlow-Setup-1.1.1-beta.7-x64.exe)** | Setup program, 125 MB. Recommended: installs the app and keeps it up to date. |
+| [Portable version](https://github.com/Fredrickmureti/AccrualFlow-Releases/releases/download/v1.1.1-beta.7/AccrualFlow-Portable-1.1.1-beta.7-x64.exe) | Single file, 124 MB. Runs without installing; does not update itself. |
 
 > Only a test version has been published so far. It is meant for trying the app out before the first general release.
 
